@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sami's Food</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fffdf7;
+            color: #333;
+        }
+
+        header {
+            background: #d54b3d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #b63e33;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200') center/cover no-repeat;
+            height: 55vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 0px 2px 6px rgba(0,0,0,0.6);
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #d54b3d;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .item {
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            background: white;
+        }
+
+        footer {
+            text-align: center;
+            background: #d54b3d;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        #topBtn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #d54b3d;
+            color: white;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sami's Food Restaurant</h1>
+        <p>Fresh • Delicious • Authentic</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+        Welcome to Sami's Food
+    </div>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Sami's Food is a family-owned restaurant dedicated to serving delicious and authentic dishes made from the freshest ingredients. Our passion for food and commitment to quality has made us a favorite among locals and visitors alike. Whether you're craving a hearty meal or a light bite, we have something for everyone.
+        </p>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid"> 
+            <div class="item"><strong>Grilled Chicken</strong><br>$14</div>
+            <div class="item"><strong>Pasta Primavera</strong><br>$12</div>
+            <div class="item"><strong>Beef Tacos</strong><br>$10</div>
+            <div class="item"><strong>Garden Salad</strong><br>$8</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p><strong>Address:</strong> 123 Food Street, Flavor Town</p>
+        <p><strong>Phone:</strong> (555) 123-4567</p>
+        <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+    </section>
+
+    <footer>
+        © 2025 Sami's Food — All Rights Reserved
+    </footer>
+
+    <button id="topBtn">↑ Top</button>
+
+    <script>
+        const topBtn = document.getElementById("topBtn");
+
+        window.onscroll = () => {
+            topBtn.style.display = window.scrollY > 200 ? "block" : "none";
+        };
+
+        topBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    </script>
+
+</body>
+</html>
